@@ -1,0 +1,65 @@
+/* .category-hover:hover{
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.active-category{
+    position: absolute;
+    right: 16px;
+    top: 20%;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #fff;
+
+}
+
+.category-image{
+    width: 64px;
+    height: 64px;
+    border-radius: 10%;
+    border: 3px solid white;
+} */
+
+
+
+.category-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 10px; /* slightly more padding like screenshot */
+    border-radius: 50px; /* pill shape */
+    background-color: white; /* softer light grey, closer to screenshot */
+    margin-right: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    font-size: 0.875rem;
+    color: #333;
+    white-space: nowrap;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05); /* subtle shadow for depth */
+}
+
+.category-card:hover {
+    background-color: #ffe0b3; /* soft hover highlight, lighter orange */
+    transform: translateY(-2px);
+}
+
+.category-image {
+    width: 28px; /* slightly bigger like screenshot */
+    height: 28px;
+    margin-right: 10px; /* more spacing between image & text */
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.category-title {
+    display: inline-block;
+}
+
+.selected {
+    background-color: #ff9900; /* active orange */
+    color: #fff;
+}

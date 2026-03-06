@@ -1,0 +1,100 @@
+/* FULL PAGE BACKGROUND */
+.register-background {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        rgba(255,255,255,0.6),
+        rgba(255,255,255,0.6)
+    ),
+    url("../../assets/LoginPage.jpg");
+
+    background-size: cover;
+    background-position: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* CARD */
+.register-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 2.5rem;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+
+/* TITLE */
+.title {
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* FORM GROUP */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-size: 14px;
+    color: #555;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #000;
+    outline: none;
+}
+
+
+/* BUTTON */
+.register-btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: rgb(19, 18, 18);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.register-btn:hover {
+    background: #333;
+}
+
+
+/* LOGIN LINK */
+.login-link {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 14px;
+    color: #666;
+}
+
+.login-link span {
+    font-weight: 600;
+    color: #000;
+    cursor: pointer;
+}
